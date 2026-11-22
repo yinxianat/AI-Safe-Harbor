@@ -868,10 +868,7 @@ function FindSomeoneCard({
 
       {!hasQuery && (
         <p className="text-[11px] text-slate-500">
-          {t("circle_find_someone_hint")}{" "}
-          <Link href="/invite" className="font-medium text-emerald-600 hover:underline">
-            {t("circle_invite_by_email")}
-          </Link>.
+          {t("circle_find_someone_hint")}
         </p>
       )}
 
@@ -881,10 +878,7 @@ function FindSomeoneCard({
 
       {hasQuery && results && results.length === 0 && !searching && (
         <p className="text-xs text-slate-500">
-          {t("circle_no_one_found_invite")}{" "}
-          <Link href="/invite" className="underline font-medium">
-            {t("circle_invite_by_email")}
-          </Link>.
+          {t("circle_no_one_found")}
         </p>
       )}
 
